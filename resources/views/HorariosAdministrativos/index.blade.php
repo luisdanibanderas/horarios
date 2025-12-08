@@ -38,14 +38,15 @@
                     <table class="table table-striped table-hover">
                         <thead class="table-dark">
                             <tr>
-                                <th>periodo</th>
-                                <th>rfc</th>
-                                <th>vigencia_inicio</th>
-                                <th>vigencia_fin</th>
-                                <th>consecutivo_admvo</th>
-                                <th>tipo_control</th>
-                                <th>status_horario</th>
-                                <th>descripcion_horario</th>
+                                <th>Periodo</th>
+                                <th>Rfc</th>
+                                <th>Fecha vigencia inicio</th>
+                                <th>Fecha vigencia fin</th>
+                                <th>Consecutivo administrativo</th>
+                                <th>Tipo de control</th>
+                                <th>Estatus de horario</th>
+                                <th>Descripcion del horario</th>
+                                <th>Acciones</th>
                             </tr>
                         </thead>
                         <tbody>
